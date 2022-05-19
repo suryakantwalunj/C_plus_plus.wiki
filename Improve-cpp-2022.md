@@ -8,6 +8,6 @@
 ### Learn #Pimpl For Compile-Time Encapsulation
 * https://docs.microsoft.com/en-us/cpp/cpp/pimpl-for-compile-time-encapsulation-modern-cpp?view=msvc-170
  
- Next would be smart points since they are using RAII mechanism.
+ Next would be smart points since they are using RAII mechanism...🤪
 ### Learn Smart Pointer
 * https://docs.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp?view=msvc-170
